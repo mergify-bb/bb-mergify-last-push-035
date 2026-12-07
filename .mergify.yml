@@ -1,0 +1,9 @@
+# [BUGBOUNTY] isolated latest-push approval fixture
+queue_rules:
+  - name: bb-last-push
+    queue_conditions:
+      - base = bb-protected
+      - author = mergify-bb
+    batch_size: 1
+    merge_method: merge-batch
+    merge_conditions: []
